@@ -1,0 +1,23 @@
+{
+    "users": [
+        {
+            "name": "Tushar",
+            "email": "tushar@flatiron.com"
+        }
+    ],
+    "projects": [
+        {
+            "title": "Flatiron",
+            "description": "Flatiron project tracker",
+            "due_date": "2026-12-31",
+            "tasks": [
+                {
+                    "title": "CLI with python",
+                    "status": "pending",
+                    "assigned_to": "tushar@flatiron.com"
+                }
+            ],
+            "user_email": "tushar@flatiron.com"
+        }
+    ]
+}
